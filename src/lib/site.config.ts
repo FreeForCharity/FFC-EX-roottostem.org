@@ -186,7 +186,7 @@ export const siteConfig: SiteConfig = {
     'Founded in 2014, Root to STEM aims to eliminate the gender gap in technical careers by providing resources to educators and parents to nurture the roots of STEM in young women.',
   shortDescription:
     'Founded in 2014, Root to STEM aims to eliminate the gender gap in technical careers by providing resources to educators and parents to nurture the roots of STEM in young women.',
-  url: 'https://freeforcharity.github.io',
+  url: 'https://roottostem.org',
   twitterHandle: '',
   contactEmail: '',
   keywords: ['nonprofit', 'charity', 'donate', 'volunteer', 'Root to STEM'],
