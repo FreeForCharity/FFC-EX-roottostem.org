@@ -11,7 +11,7 @@
 
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-roottostem.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-roottostem.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-roottostem.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-roottostem.org/security-acknowledgements
+Canonical: https://roottostem.org/.well-known/security.txt
+Canonical: https://roottostem.org/security.txt
+Policy: https://roottostem.org/vulnerability-disclosure-policy
+Acknowledgments: https://roottostem.org/security-acknowledgements
